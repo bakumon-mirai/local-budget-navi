@@ -61,6 +61,10 @@ claude   # codex・gemini など、使うエージェントに読み替え
 
 指示書（[docs/ai-setup-guide.md](docs/ai-setup-guide.md)）は人間が読んで手作業で進めることもできます。
 
+#### 公開したあとに更新するとき
+
+新年度の予算への切り替えや誤りの修正など、やりたいことごとに貼り付ける文を [docs/update-guide.md](docs/update-guide.md) に用意しています。
+
 ### B. 自分で進める
 
 必要なものは次のとおりです（Node.js や Docker は不要です。Windows の場合は **Git Bash** または **WSL2** 上で以下のコマンドを実行してください）。
@@ -143,6 +147,7 @@ python3 -m http.server 8000
 | `tools/generate_sample_data.py` | 架空「サンプル市」のサンプルデータとプレースホルダー `og.png` を生成 |
 | `tools/ref/` | 検算用の参照データ（決算カード `kessan_card.json`、決算剰余金積立 `josho_tsumitate.json`） |
 | `docs/ai-setup-guide.md` | AI エージェント向けセットアップ指示書 |
+| `docs/update-guide.md` | 公開後の更新ガイド（AI エージェントへの頼み方と更新手順） |
 | `docs/fork-guide.md` | 別地域向け fork 手順書・データスキーマ・チェックリスト |
 | `docs/hikaku.md` | 「似た市と比べる」の比較先の選び方ガイド |
 | `.claude/skills/budget-survey/SKILL.md` | 自治体の予算公開資料を調べる調査スキル |
